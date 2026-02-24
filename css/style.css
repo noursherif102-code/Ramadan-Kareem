@@ -1,0 +1,20 @@
+/* Custom Background (Requirement 1) */
+body {
+    background: radial-gradient(circle, #1a2a3a 0%, #0d151c 100%);
+}
+
+/* Custom Fade-in Animation (Requirement 6) */
+.fade-in {
+    animation: fadeInEffect 2s ease-in-out;
+}
+
+@keyframes fadeInEffect {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Simple hover effect for the button */
+.btn:hover {
+    transform: scale(1.02);
+    transition: 0.2s;
+}

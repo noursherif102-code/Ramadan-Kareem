@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadan Kareem!</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+<div class="container text-center fade-in" style="max-width: 450px;">
+        
+        <!-- text-warning gives that golden color from Bootstrap -->
+        <h1 class="display-4 fw-bold text-warning mb-1">🌙 Ramadan Kareem 🌙</h1>
+        <p class="text-white small mb-4">Write a name and send a beautiful greeting</p>
+
+        <!-- form-control is the standard Bootstrap input style -->
+        <input type="text" id="userName" placeholder="pls write ur name" class="form-control text-center mb-3">
+        
+        <!-- btn-warning is the built-in yellow button; w-100 makes it full width -->
+        <button class="btn btn-warning w-100 fw-bold py-2" onclick="generateGreeting()">
+            Generate Greeting
+        </button>
+
+        <!-- border-warning and rounded-3 use Bootstrap's border utilities -->
+        <div id="greetingResult" class="mt-4 p-4 border border-warning border-2 rounded-3 d-none">
+            <h2 id="displayName" class="text-warning fw-bold h4"></h2>
+            <p class="text-white small mb-0">May Allah bless you in this holy month 🌙✨</p>
+        </div>
+    </div>
+
+<script src="js/script.js"></script>
+<script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
